@@ -1,4 +1,4 @@
-**Understanding Water Contaminant Data**
+# **Understanding Water Contaminant Data**
 
 *A primer for the water service site area-level enhancement data sets: Where water service data come from, how its tables work, how to link them to further information, and what the known caveats are.*
 
